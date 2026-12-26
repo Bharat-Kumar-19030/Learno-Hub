@@ -3,32 +3,83 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Deployment &amp; DevOps Tools</title>
+  <title>Deployment &amp; DevOps Tools — LearnWeb</title>
   <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
   <header class="site-header">
-    <h1>LearnWeb — Blog</h1>
+    <h1>LearnWeb</h1>
+    <button class="nav-toggle" aria-label="Menu" onclick="document.querySelector('.site-header nav').classList.toggle('open')">
+      <span></span><span></span><span></span>
+    </button>
     <nav>
       <a href="../index.html">Home</a>
+      <a href="../services.html">Services</a>
+      <a href="blog-tools.html" class="active">Blogs</a>
+      <a href="../privacy.html">Privacy</a>
+      <a href="../terms.html">Terms</a>
+      <a href="../refund.html">Refunds</a>
       <a href="../contact.html">Contact</a>
     </nav>
   </header>
 
   <main class="content">
-    <article class="blogs">
-      <h2>Deployment &amp; DevOps Tools</h2>
-      <p>Published: December 20, 2026</p>
-      <p>Common deployment and DevOps tools include:</p>
-      <ul>
-        <li><strong>CI/CD:</strong> GitHub Actions, GitLab CI, CircleCI</li>
-        <li><strong>Hosting &amp; Platforms:</strong> Netlify, Vercel, Cloudflare Pages for static sites; AWS, GCP, Azure for dynamic services</li>
-        <li><strong>Containerization:</strong> Docker, container registries, and Kubernetes for orchestration</li>
-      </ul>
-      <p>For a static site like this one, hosting on Netlify, Vercel, or static object storage is a simple and cost-effective choice.</p>
+    <a href="../index.html" class="back-link">Back to Home</a>
+
+    <article class="article-page">
+      <div class="article-header">
+        <h2>Deployment &amp; DevOps Tools</h2>
+        <div class="article-meta">
+          <span class="date-badge">December 20, 2026</span>
+          <span>5 min read</span>
+        </div>
+      </div>
+
+      <img src="https://images.unsplash.com/photo-1667372393119-3d4c48d07fc9?w=960&h=360&fit=crop" alt="Deployment pipeline visualisation" loading="lazy" style="width:100%;display:block">
+
+      <div class="article-body">
+        <p>Shipping your code to production can feel overwhelming when you are starting out, but the right set of tools makes the process repeatable and stress-free. Here is an overview of the most common deployment and DevOps tools used in modern web development.</p>
+
+        <h3>CI/CD Pipelines</h3>
+        <p>Continuous Integration and Continuous Deployment pipelines automate the build, test and release cycle so every code change is validated before it reaches users.</p>
+        <ul>
+          <li><strong>GitHub Actions</strong> — tightly integrated with GitHub repositories, great for open-source and small teams.</li>
+          <li><strong>GitLab CI</strong> — built into GitLab with a powerful YAML-based pipeline syntax.</li>
+          <li><strong>CircleCI</strong> — a hosted CI service with Docker-first workflows and fast build times.</li>
+        </ul>
+
+        <h3>Hosting &amp; Platforms</h3>
+        <p>Where your app lives matters for performance, cost and ease of maintenance.</p>
+        <ul>
+          <li><strong>Netlify &amp; Vercel</strong> — one-click deploys for static sites and serverless functions.</li>
+          <li><strong>Cloudflare Pages</strong> — edge-deployed static hosting with built-in CDN.</li>
+          <li><strong>AWS, GCP, Azure</strong> — full cloud platforms for dynamic services, databases and scaling.</li>
+        </ul>
+
+        <h3>Containerisation</h3>
+        <p>Containers package your app with its dependencies so it runs the same everywhere.</p>
+        <ul>
+          <li><strong>Docker</strong> — the standard for building and running containers locally and in production.</li>
+          <li><strong>Kubernetes</strong> — orchestrates containers at scale across clusters of machines.</li>
+          <li><strong>Container registries</strong> — Docker Hub, GitHub Container Registry and cloud-native registries store your images.</li>
+        </ul>
+
+        <p>For a static site like this one, hosting on Netlify, Vercel or static object storage is a simple and cost-effective choice. As your projects grow more complex, investing in CI/CD and containers pays off quickly.</p>
+      </div>
     </article>
   </main>
 
-  <footer class="site-footer">&copy; 2026 LearnWeb</footer>
+  <footer class="site-footer">
+    <nav>
+      <a href="../index.html">Home</a>
+      <a href="../services.html">Services</a>
+      <a href="blog-tools.html">Blogs</a>
+      <a href="../privacy.html">Privacy</a>
+      <a href="../terms.html">Terms</a>
+      <a href="../refund.html">Refunds</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+    <p>&copy; 2026 LearnWeb</p>
+  </footer>
 </body>
 </html>

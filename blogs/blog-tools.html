@@ -3,34 +3,93 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Essential Tools for Full-Stack Web Development</title>
+  <title>Essential Tools for Full-Stack Web Development — LearnWeb</title>
   <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
   <header class="site-header">
-    <h1>LearnWeb — Blog</h1>
+    <h1>LearnWeb</h1>
+    <button class="nav-toggle" aria-label="Menu" onclick="document.querySelector('.site-header nav').classList.toggle('open')">
+      <span></span><span></span><span></span>
+    </button>
     <nav>
       <a href="../index.html">Home</a>
+      <a href="../services.html">Services</a>
+      <a href="blog-tools.html" class="active">Blogs</a>
+      <a href="../privacy.html">Privacy</a>
+      <a href="../terms.html">Terms</a>
+      <a href="../refund.html">Refunds</a>
       <a href="../contact.html">Contact</a>
     </nav>
   </header>
 
   <main class="content">
-    <article class="blogs">
-      <h2>Essential Tools for Full-Stack Web Development</h2>
-      <p>Published: December 10, 2026</p>
-      <p>Full-stack development requires a set of reliable tools. Here are common categories and examples:</p>
-      <ul>
-        <li><strong>Code editors:</strong> VS Code, JetBrains WebStorm — for editing and integrating extensions.</li>
-        <li><strong>Package managers:</strong> npm, yarn, pnpm — manage dependencies for frontend and backend.</li>
-        <li><strong>Build tools and bundlers:</strong> Vite, Webpack, esbuild — bundle and optimize assets.</li>
-        <li><strong>Testing:</strong> Jest, Mocha, Playwright — unit and end-to-end testing.</li>
-        <li><strong>Version control:</strong> Git — source history and collaboration.</li>
-      </ul>
-      <p>Familiarity with these tools helps you move quickly from idea to working project.</p>
+    <a href="../index.html" class="back-link">Back to Home</a>
+
+    <article class="article-page">
+      <div class="article-header">
+        <h2>Essential Tools for Full-Stack Web Development</h2>
+        <div class="article-meta">
+          <span class="date-badge">December 10, 2026</span>
+          <span>6 min read</span>
+        </div>
+      </div>
+
+      <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=960&h=360&fit=crop" alt="Code on a monitor" loading="lazy" style="width:100%;display:block">
+
+      <div class="article-body">
+        <p>Full-stack development requires a set of reliable tools that work together across the front-end and back-end. Whether you are just starting out or looking to level up, here are the categories and tools worth knowing.</p>
+
+        <h3>Code Editors</h3>
+        <p>Your editor is where you spend most of your time — pick one that fits your workflow.</p>
+        <ul>
+          <li><strong>VS Code</strong> — free, extensible and the most popular editor for web development. Extensions for every framework and language.</li>
+          <li><strong>JetBrains WebStorm</strong> — a paid IDE with deeper refactoring support, built-in debugging and framework-aware code completion.</li>
+        </ul>
+
+        <h3>Package Managers</h3>
+        <p>Managing dependencies is a core part of any JavaScript project.</p>
+        <ul>
+          <li><strong>npm</strong> — ships with Node.js, the default choice for most projects.</li>
+          <li><strong>yarn</strong> — faster installs and deterministic lockfiles.</li>
+          <li><strong>pnpm</strong> — disk-efficient with a content-addressable store that avoids duplicate packages.</li>
+        </ul>
+
+        <h3>Build Tools and Bundlers</h3>
+        <p>Bundlers turn your source code into optimised assets the browser can load quickly.</p>
+        <ul>
+          <li><strong>Vite</strong> — lightning-fast dev server with hot module replacement, great for React and Vue.</li>
+          <li><strong>Webpack</strong> — the most configurable bundler with a mature plugin ecosystem.</li>
+          <li><strong>esbuild</strong> — written in Go for speed, often used under the hood by other tools.</li>
+        </ul>
+
+        <h3>Testing</h3>
+        <p>Automated tests catch bugs before your users do.</p>
+        <ul>
+          <li><strong>Jest</strong> — zero-config unit testing for JavaScript and TypeScript.</li>
+          <li><strong>Mocha</strong> — flexible test runner with a rich assertion library ecosystem.</li>
+          <li><strong>Playwright</strong> — end-to-end browser testing across Chromium, Firefox and WebKit.</li>
+        </ul>
+
+        <h3>Version Control</h3>
+        <p><strong>Git</strong> is non-negotiable. It tracks your source history, enables collaboration and is the foundation of every CI/CD pipeline. Learn branching, merging and pull requests early.</p>
+
+        <p>Familiarity with these tools helps you move quickly from idea to working project. You do not need to master every tool at once — start with an editor, npm and Git, then layer in bundlers and testing as your projects grow.</p>
+      </div>
     </article>
   </main>
 
-  <footer class="site-footer">&copy; 2026 LearnWeb</footer>
+  <footer class="site-footer">
+    <nav>
+      <a href="../index.html">Home</a>
+      <a href="../services.html">Services</a>
+      <a href="blog-tools.html">Blogs</a>
+      <a href="../privacy.html">Privacy</a>
+      <a href="../terms.html">Terms</a>
+      <a href="../refund.html">Refunds</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+    <p>&copy; 2026 LearnWeb</p>
+  </footer>
 </body>
 </html>

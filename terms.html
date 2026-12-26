@@ -9,22 +9,30 @@
 <body>
   <header class="site-header">
     <h1>LearnWeb</h1>
+    <button class="nav-toggle" aria-label="Menu" onclick="document.querySelector('.site-header nav').classList.toggle('open')">
+      <span></span><span></span><span></span>
+    </button>
     <nav>
       <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="blogs/blog-tools.html">Blogs</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html" class="active">Terms</a>
+      <a href="refund.html">Refunds</a>
       <a href="contact.html">Contact</a>
     </nav>
   </header>
 
   <main class="content">
-    <article class="blogs">
+    <section class="policy-content">
       <h2>Terms &amp; Conditions</h2>
-      <p>Effective date: November 5, 2026</p>
+      <span class="last-updated">Effective date: November 5, 2026</span>
 
       <h3>Acceptance</h3>
       <p>By using LearnWeb you agree to these Terms. If you do not agree, please do not use the site.</p>
 
       <h3>Services</h3>
-      <p>LearnWeb provides educational resources, project guidance, and personalized technical assistance. Access to certain learning support services may require payment for access and support.</p>
+      <p>LearnWeb provides educational resources, project guidance and personalised technical assistance. Access to certain learning support services may require payment for access and support.</p>
 
       <h3>User Conduct</h3>
       <p>You must use the site lawfully and respectfully. Do not attempt to disrupt the site or misuse content.</p>
@@ -40,9 +48,20 @@
 
       <h3>Contact</h3>
       <p>Questions can be sent to bharatkumar19030@gmail.com.</p>
-    </article>
+    </section>
   </main>
 
-  <footer class="site-footer">&copy; 2026 LearnWeb</footer>
+  <footer class="site-footer">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="blogs/blog-tools.html">Blogs</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="refund.html">Refunds</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <p>&copy; 2026 LearnWeb</p>
+  </footer>
 </body>
 </html>
